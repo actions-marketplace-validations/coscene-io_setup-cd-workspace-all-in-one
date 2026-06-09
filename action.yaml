@@ -122,7 +122,7 @@ runs:
         resource-group: ${{ inputs.azure-aks-resource-group }}
         cluster-name: ${{ inputs.azure-aks-cluster-name }}
         admin: true
-    - uses: coscene-io/setup-cd-tools@v2.0.1
+    - uses: coscene-io/setup-cd-tools@v2.1.1
       if: ${{ inputs.need-cd-tools == 'true' }}
       env:
         ACTIONS_ALLOW_UNSECURE_COMMANDS: "true"
